@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chakravarthi cool drinks & Tiffin Shop - Order with WhatsApp</title>
+  <link rel="stylesheet" href="sai.css" />
+</head>
+<body>
+<header>
+  <h1>Chakravarthi cool drinks & Tiffin Shop</h1>
+</header>
+
+<div class="container">
+  <h2>Today Menu</h2>
+  <div class="menu-grid">
+    <div class="item-card">
+      <h4>Idli (4 pcs)</h4>
+      <span>₹30</span>
+      <label>Qty: <input type="number" min="0" value="0" class="qty" data-name="Idli (4)" data-price="30"></label>
+    </div>
+    <div class="item-card">
+      <h4>Dosa</h4>
+      <span>₹35</span>
+      <label>Qty: <input type="number" min="0" value="0" class="qty" data-name="Dosa" data-price="35"></label>
+    </div>
+    <div class="item-card">
+      <h4>Punugu</h4>
+      <span>₹30</span>
+      <label>Qty: <input type="number" min="0" value="0" class="qty" data-name="Punugu" data-price="30"></label>
+    </div>
+    <div class="item-card">
+      <h4>Puri (2 pcs)</h4>
+      <span>₹30</span>
+      <label>Qty: <input type="number" min="0" value="0" class="qty" data-name="Puri (2)" data-price="30"></label>
+    </div>
+    <div class="item-card">
+      <h4>Tea</h4>
+      <span>₹10</span>
+      <label>Qty: <input type="number" min="0" value="0" class="qty" data-name="Tea" data-price="10"></label>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Place Your Order</h2>
+  <form id="orderForm">
+    <label>Your Name: <input type="text" id="custName" required /></label>
+    <label>Mobile Number: <input type="number" id="phone" required /></label>
+    <label>Order Type:
+      <select id="orderType">
+        <option value="takeaway">Takeaway</option>
+        <option value="delivery">Home Delivery (nearby)</option>
+      </select>
+    </label>
+    <label id="addressLabel" style="display:none;">Delivery Address:
+      <textarea id="address" rows="3"></textarea>
+    </label>
+    <label>Preferred Time: <input type="time" id="time" /></label>
+    <label>Notes: <textarea id="notes" rows="2" placeholder="Less oil, extra chutney, etc."></textarea></label>
+    <button type="button" class="btn" onclick="placeOrder()">Submit Order via WhatsApp</button>
+  </form>
+</div>
+
+<script src="sai.js"></script>
+</body>
+</html>
